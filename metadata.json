@@ -4,11 +4,11 @@
   "symbol": "BSC",
   "website": "https://bazerwallet.com",
   "logo": {
-    "url": "https://raw.githubusercontent.com/BazerDevGit/lstb-metadata/a812d8fc1bd6ec46e2a964dfee5ee2670d6ff27f/Frame%2015.png"
+    "url": "https://raw.githubusercontent.com/BazerDevGit/bsc-metadata/refs/heads/main/Frame%2013.jpg"
   },
   "description": {
     "format": "markdown",
-    "image_url": "https://raw.githubusercontent.com/BazerDevGit/lstb-metadata/a812d8fc1bd6ec46e2a964dfee5ee2670d6ff27f/Frame%2015.png",
+    "image_url": "https://raw.githubusercontent.com/BazerDevGit/bsc-metadata/refs/heads/main/Frame%2013.jpg",
     "video_url": null,
     "content": [
       {
