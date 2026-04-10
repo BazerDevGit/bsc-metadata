@@ -1,0 +1,38 @@
+{
+  "version": "1.0",
+  "name": "Bazer Stable Coin",
+  "symbol": "BSC",
+  "website": "https://bazerwallet.com",
+  "logo": {
+    "url": "https://raw.githubusercontent.com/BazerDevGit/lstb-metadata/a812d8fc1bd6ec46e2a964dfee5ee2670d6ff27f/Frame%2015.png"
+  },
+  "description": {
+    "format": "markdown",
+    "image_url": "https://raw.githubusercontent.com/BazerDevGit/lstb-metadata/a812d8fc1bd6ec46e2a964dfee5ee2670d6ff27f/Frame%2015.png",
+    "video_url": null,
+    "content": [
+      {
+        "language": "en",
+        "text": "**BSC Token — Utility Stablecoin of the Axiome Blockchain**\n\nBSC is a decentralized stablecoin backed by reserves and used within the Axiome ecosystem.\n\n**How it works:**\n- Anyone can mint BSC\n- Issuance occurs by depositing reserves via an oracle\n- Fixed rate: 1 BSC = 1 USDT (BEP-20)\n\n**Collateral:**\n- Each BSC is fully backed by reserves in the BEP-20 network\n- The reserve is managed through an oracle\n\n**Withdrawal:**\n- Burn BSC and specify the receiving address\n- Receive equivalent USDT (BEP-20)\n\n**Usage:**\n- Oracle is available in the Stake Wallet menu\n- All operations are transparent and publicly broadcasted\n\nLaunch: http://t.me/Bazer_stake_bot?start=bzr92c1frq6ttv\nBroadcast: https://t.me/bazer_bot1\nDiscussion: https://t.me/AXIOMEBlockchain_russian"
+      },
+      {
+        "language": "ru",
+        "text": "**BSC Token — утилитарный стейблкоин блокчейна Axiome**\n\nBSC — это децентрализованный стейблкоин, обеспеченный резервами и используемый внутри экосистемы Axiome.\n\n**Как работает:**\n- Эмиссия доступна любому пользователю\n- Выпуск происходит через оракул при размещении резерва\n- Фиксированный курс: 1 BSC = 1 USDT (BEP-20)\n\n**Обеспечение:**\n- Каждый BSC полностью обеспечен резервом в сети BEP-20\n- Резерв управляется через оракул\n\n**Вывод:**\n- Сожгите BSC и укажите адрес получения\n- Получите эквивалент в USDT (BEP-20)\n\n**Использование:**\n- Оракул доступен в меню Stake Wallet\n- Все операции прозрачны и публичны\n\nЗапуск: http://t.me/Bazer_stake_bot?start=bzr92c1frq6ttv\nТрансляция: https://t.me/bazer_bot1\nОбсуждение: https://t.me/AXIOMEBlockchain_russian"
+      },
+      {
+        "language": "de",
+        "text": "**BSC Token — Utility-Stablecoin der Axiome-Blockchain**\n\nBSC ist ein dezentraler Stablecoin, der durch Reserven gedeckt ist und im Axiome-Ökosystem verwendet wird.\n\n**Funktionsweise:**\n- Jeder kann BSC erzeugen\n- Ausgabe erfolgt über ein Orakel durch Hinterlegung von Reserven\n- Fester Kurs: 1 BSC = 1 USDT (BEP-20)\n\n**Besicherung:**\n- Jeder BSC ist vollständig durch Reserven im BEP-20-Netzwerk gedeckt\n- Verwaltung erfolgt über ein Orakel\n\n**Auszahlung:**\n- BSC verbrennen und Empfangsadresse angeben\n- USDT (BEP-20) erhalten\n\n**Nutzung:**\n- Orakel im Menü Stake Wallet verfügbar\n- Alle Vorgänge sind transparent und öffentlich\n\nStart: http://t.me/Bazer_stake_bot?start=bzr92c1frq6ttv\nBroadcast: https://t.me/bazer_bot1\nDiskussion: https://t.me/AXIOMEBlockchain_russian"
+      },
+      {
+        "language": "tr",
+        "text": "**BSC Token — Axiome Blockchain’in Utility Stablecoin’i**\n\nBSC, rezervlerle desteklenen ve Axiome ekosisteminde kullanılan merkeziyetsiz bir stablecoin’dir.\n\n**Nasıl çalışır:**\n- Herkes BSC üretebilir\n- Üretim oracle üzerinden rezerv yatırarak yapılır\n- Sabit oran: 1 BSC = 1 USDT (BEP-20)\n\n**Teminat:**\n- Her BSC, BEP-20 ağındaki rezervlerle tamamen desteklenir\n- Oracle üzerinden yönetilir\n\n**Çekim:**\n- BSC yakılır ve adres belirtilir\n- USDT (BEP-20) alınır\n\n**Kullanım:**\n- Oracle Stake Wallet menüsünde bulunur\n- Tüm işlemler şeffaftır\n\nBaşlat: http://t.me/Bazer_stake_bot?start=bzr92c1frq6ttv\nYayın: https://t.me/bazer_bot1\nTartışma: https://t.me/AXIOMEBlockchain_russian"
+      }
+    ]
+  },
+  "socials": {
+    "Telegram": "https://t.me/AXIOME_validator_channel"
+  },
+  "legal": null,
+  "audit": null,
+  "contacts": null
+}
